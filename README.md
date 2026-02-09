@@ -1,230 +1,354 @@
-# Blue Ticket - Event Management Platform
+# Blue Ticket - Full Stack Event Management Platform
 
-A modern, full-featured event ticketing and management platform built with Angular 19. This application provides both a user-facing interface for browsing and booking events, and an admin dashboard for managing events, users, and analytics.
+A complete event ticketing and management platform with a modern Angular frontend and a robust Spring Boot backend API.
 
-## 🌟 Features
+## 📋 Project Overview
 
-### User Features
-- **Event Browsing**: Browse events by categories (Music & Concerts, Arts & Culture, Sports, etc.)
-- **Featured Events**: Highlighted events with special promotions
-- **Event Details**: Comprehensive event information including date, location, pricing, and FAQs
-- **Responsive Design**: Fully responsive UI that works on desktop, tablet, and mobile devices
-- **Search & Filter**: Easy navigation and event discovery
+This is a full-stack application that provides:
+- **Frontend**: Modern Angular 19 UI with responsive design for users and administrators
+- **Backend**: RESTful API built with Spring Boot 3.1 for event and ticket management
 
-### Admin Features
-- **Dashboard Analytics**: Real-time statistics for events, users, revenue, and ticket sales
-- **Event Management**: Create, view, edit, and delete events
-- **Visual Charts**: Revenue overview and popular categories visualization
-- **Event Grid View**: Card-based layout with quick actions (view, edit, delete)
-- **Search & Filters**: Advanced filtering by category, status, and sorting options
-- **Status Tracking**: Track event status (Active, Upcoming, Completed)
+## 🏗️ Architecture
 
-## 🛠️ Tech Stack
+```
+ticket_management/
+├── frontend/          # Angular 19 UI application
+│   ├── src/
+│   ├── public/
+│   ├── angular.json
+│   └── package.json
+├── backend/           # Spring Boot REST API
+│   ├── src/
+│   │   ├── main/java/
+│   │   └── test/java/
+│   ├── pom.xml
+│   └── README.md
+└── README.md          # This file
+```
 
-- **Framework**: Angular 19 (Standalone Components)
-- **Language**: TypeScript
-- **Styling**: SCSS
-- **Routing**: Angular Router with Lazy Loading
-- **SSR**: Angular Universal (Server-Side Rendering)
-- **Build Tool**: Angular CLI with esbuild
-- **Package Manager**: npm
+## 🚀 Quick Start
 
-## 📋 Prerequisites
+### Prerequisites
 
-Before you begin, ensure you have the following installed:
+#### For Frontend:
 - Node.js (v18 or higher)
 - npm (v9 or higher)
 - Angular CLI (v19 or higher)
 
-## 🚀 Installation
+#### For Backend:
+- Java JDK 17 or higher
+- Maven 3.6+
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd event-management
-   ```
+### Running the Application
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+#### 1. Start the Backend Server
 
-3. **Run the development server**
-   ```bash
-   npm start
-   # or
-   ng serve
-   ```
-
-4. **Open your browser**
-   Navigate to `http://localhost:4200/`
-
-## 📁 Project Structure
-
-```
-event-management/
-├── src/
-│   ├── app/
-│   │   ├── component/
-│   │   │   ├── admin/
-│   │   │   │   ├── dashboard/
-│   │   │   │   │   ├── dashboard.html
-│   │   │   │   │   ├── dashboard.scss
-│   │   │   │   │   └── dashboard.ts
-│   │   │   │   └── events/
-│   │   │   │       ├── events.html
-│   │   │   │       ├── events.scss
-│   │   │   │       └── events.ts
-│   │   │   ├── event-detail/
-│   │   │   │   ├── event-detail.html
-│   │   │   │   ├── event-detail.scss
-│   │   │   │   └── event-detail.ts
-│   │   │   └── user/
-│   │   │       └── home/
-│   │   │           ├── home.html
-│   │   │           ├── home.scss
-│   │   │           └── home.ts
-│   │   ├── app.config.ts
-│   │   ├── app.html
-│   │   ├── app.routes.ts
-│   │   └── app.ts
-│   ├── styles.scss
-│   └── index.html
-├── angular.json
-├── package.json
-├── tsconfig.json
-└── README.md
-```
-
-## 🗺️ Routes
-
-### User Routes
-| Route | Component | Description |
-|-------|-----------|-------------|
-| `/user` | Home | Main landing page with event listings |
-| `/user/event/:id` | EventDetail | Detailed view of a specific event |
-
-### Admin Routes
-| Route | Component | Description |
-|-------|-----------|-------------|
-| `/admin` | Dashboard (redirect) | Redirects to dashboard |
-| `/admin/dashboard` | Dashboard | Admin dashboard with statistics and charts |
-| `/admin/events` | Events | Event management interface |
-
-## 🎨 Design Features
-
-### Color Scheme
-- **Primary Blue**: `#2563eb`
-- **Background**: `#f1f5f9`
-- **Text Primary**: `#1e293b`
-- **Text Secondary**: `#64748b`
-
-### UI Components
-- **Cards**: Event cards with hover effects and shadows
-- **Buttons**: Multiple button styles (primary, outline, small)
-- **Stats Cards**: Color-coded statistics with icons
-- **Charts**: Bar charts and progress bars for analytics
-- **Tables**: Responsive data tables with actions
-- **Sidebar**: Fixed navigation sidebar for admin panel
-
-## 📱 Responsive Design
-
-The application is fully responsive with breakpoints:
-- **Desktop**: 1024px and above
-- **Tablet**: 768px - 1023px
-- **Mobile**: Below 768px
-
-## 🔧 Available Scripts
-
-### Development
 ```bash
-npm start          # Start development server
-npm run build      # Build for production
-npm run watch      # Build and watch for changes
-npm test           # Run unit tests
+cd backend
+mvn spring-boot:run
 ```
 
-### Production Build
+The backend API will be available at: **http://localhost:8080**
+
+**API Documentation (Swagger UI)**: http://localhost:8080/swagger-ui/index.html
+
+#### 2. Start the Frontend Application
+
 ```bash
-npm run build      # Creates optimized production build
+cd frontend
+npm install
+npm start
 ```
 
-The build artifacts will be stored in the `dist/` directory.
+The frontend will be available at: **http://localhost:4200**
 
-## 🎯 Key Features Implementation
+## 📦 Frontend - Angular Application
 
-### Standalone Components
-All components are built using Angular's standalone component architecture, eliminating the need for NgModules and improving tree-shaking and bundle size.
+### Features
 
-### Lazy Loading
-Routes are lazy-loaded to improve initial load time:
+#### User Features
+- Browse events by categories (Music, Arts, Sports, etc.)
+- View detailed event information
+- Responsive design for all devices
+- Search and filter events
+
+#### Admin Features
+- Dashboard with analytics and statistics
+- Event management (Create, Read, Update, Delete)
+- Visual charts for revenue and categories
+- Event status tracking
+
+### Tech Stack
+- **Framework**: Angular 19 (Standalone Components)
+- **Language**: TypeScript
+- **Styling**: SCSS
+- **SSR**: Angular Universal
+
+### Routes
+
+| Route | Description |
+|-------|-------------|
+| `/user` | User home page |
+| `/user/event/:id` | Event details |
+| `/admin/dashboard` | Admin dashboard |
+| `/admin/events` | Event management |
+
+For detailed frontend documentation, see the original README in the `frontend/` directory.
+
+## 🔧 Backend - Spring Boot API
+
+### Features
+
+- RESTful API for event and ticket management
+- JPA/Hibernate for data persistence
+- H2 in-memory database (development)
+- Spring Security configuration
+- Swagger/OpenAPI documentation
+- Comprehensive test coverage
+
+### Tech Stack
+- **Framework**: Spring Boot 3.1.0
+- **Language**: Java 17
+- **Database**: H2 (in-memory)
+- **Security**: Spring Security
+- **API Docs**: SpringDoc OpenAPI
+- **Testing**: JUnit 5, Mockito
+
+### API Endpoints
+
+#### Event Management
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/events` | Get all events |
+| GET | `/api/events/{id}` | Get event by ID |
+| POST | `/api/events` | Create a new event |
+| PUT | `/api/events/{id}` | Update an event |
+| DELETE | `/api/events/{id}` | Delete an event |
+
+#### Ticket Management
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/tickets/event/{eventId}` | Get tickets for an event |
+| GET | `/api/tickets/{id}` | Get ticket by ID |
+| POST | `/api/tickets/reserve/{ticketId}` | Reserve a ticket |
+
+For detailed backend documentation, see [backend/README.md](backend/README.md)
+
+## 🔗 Frontend-Backend Integration
+
+### API Configuration
+
+Update the Angular environment file to connect to the backend:
+
+**frontend/src/environments/environment.ts**
 ```typescript
-{
-  path: 'admin/dashboard',
-  loadComponent: () => import('./component/admin/dashboard/dashboard')
-    .then(m => m.Dashboard)
-}
+export const environment = {
+  production: false,
+  apiUrl: 'http://localhost:8080/api'
+};
 ```
 
-### Server-Side Rendering (SSR)
-The application uses Angular Universal for SSR, improving SEO and initial page load performance.
+### CORS Configuration
 
-## 📊 Admin Dashboard Features
+The backend is configured to allow CORS requests from the Angular frontend running on `localhost:4200`.
 
-### Statistics Cards
-- Total Events with growth percentage
-- Total Users with growth metrics
-- Revenue tracking
-- Tickets Sold analytics
+## 🗄️ Database
 
-### Charts
-- Revenue overview with bar chart
-- Popular categories with progress bars
-- Recent events table
+### Development (H2 In-Memory)
+- **URL**: `jdbc:h2:mem:testdb`
+- **Username**: `sa`
+- **Password**: `password`
+- **Console**: http://localhost:8080/h2
 
-### Event Management
-- Grid view with event cards
-- Search and filter functionality
-- Status badges (Active, Upcoming, Completed)
-- Quick actions (View, Edit, Delete)
-- Pagination support
+### Production
+For production, configure a persistent database (PostgreSQL/MySQL) in `backend/src/main/resources/application.properties`
 
-## 🚧 Future Enhancements
+## 🧪 Testing
 
-- [ ] User authentication and authorization
-- [ ] Payment gateway integration
+### Backend Tests
+```bash
+cd backend
+mvn test
+```
+
+**Test Coverage**: 36 tests across all layers (Repository, Service, Controller)
+
+### Frontend Tests
+```bash
+cd frontend
+npm test
+```
+
+## 📚 Documentation
+
+### API Documentation
+- **Swagger UI**: http://localhost:8080/swagger-ui/index.html
+- **OpenAPI JSON**: http://localhost:8080/v3/api-docs
+
+### Development Guides
+- [Backend README](backend/README.md) - Complete API documentation with examples
+- [Backend PROMPT_BUILD.md](backend/PROMPT_BUILD.md) - Test case generation guide
+
+## 🔐 Security
+
+### Current Configuration
+- **Development Mode**: All endpoints are publicly accessible
+- **CSRF**: Disabled for development
+- **Authentication**: Not implemented (planned for future)
+
+### Production Recommendations
+- Implement JWT-based authentication
+- Add role-based access control (RBAC)
+- Enable HTTPS
+- Configure proper CORS policies
+- Use environment-specific configurations
+
+## 🚀 Deployment
+
+### Backend Deployment
+
+#### Build JAR
+```bash
+cd backend
+mvn clean package
+```
+
+#### Run Production Build
+```bash
+java -jar target/ticket_management-1.0-SNAPSHOT.jar
+```
+
+### Frontend Deployment
+
+#### Build for Production
+```bash
+cd frontend
+npm run build
+```
+
+The production files will be in `frontend/dist/event-management/`
+
+## 📝 Environment Variables
+
+### Backend
+Create `application-prod.properties` for production:
+```properties
+server.port=8080
+spring.datasource.url=jdbc:postgresql://localhost:5432/ticketdb
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+```
+
+### Frontend
+Update environment files in `frontend/src/environments/`
+
+## 🛠️ Development Workflow
+
+1. **Start Backend**: `cd backend && mvn spring-boot:run`
+2. **Start Frontend**: `cd frontend && npm start`
+3. **Access Application**: http://localhost:4200
+4. **Test Backend API**: http://localhost:8080/swagger-ui/index.html
+5. **Run Tests**:
+   - Backend: `mvn test`
+   - Frontend: `npm test`
+
+## 🎯 Example API Usage
+
+### Create an Event
+```bash
+curl -X POST http://localhost:8080/api/events \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": "Rock Concert 2026",
+    "date": "2026-06-15",
+    "location": "Madison Square Garden"
+  }'
+```
+
+### Get All Events
+```bash
+curl http://localhost:8080/api/events
+```
+
+### Reserve a Ticket
+```bash
+curl -X POST http://localhost:8080/api/tickets/reserve/1
+```
+
+## 🔄 Future Enhancements
+
+### Planned Features
+- [ ] User authentication and authorization (JWT)
+- [ ] Payment gateway integration (Stripe/PayPal)
 - [ ] Email notifications
-- [ ] Booking management system
 - [ ] User profile management
-- [ ] Advanced analytics and reporting
-- [ ] Real-time updates using WebSockets
-- [ ] Event calendar view
+- [ ] Booking history and management
 - [ ] QR code generation for tickets
+- [ ] Real-time updates using WebSockets
+- [ ] Advanced analytics and reporting
 - [ ] Social media integration
+- [ ] Mobile app (React Native/Flutter)
+
+### Technical Improvements
+- [ ] Implement Redis caching
+- [ ] Add database migrations (Flyway/Liquibase)
+- [ ] Set up CI/CD pipeline
+- [ ] Add Docker containerization
+- [ ] Implement rate limiting
+- [ ] Add monitoring and logging (ELK Stack)
+- [ ] Performance optimization
 
 ## 🐛 Known Issues
 
-- Dynamic route prerendering requires `getPrerenderParams` (configured to use Client-side rendering)
-- Some Unsplash images may require updated URLs
+- Dynamic route prerendering requires additional configuration
+- H2 database is for development only - configure persistent database for production
+- CORS is currently permissive - restrict in production
 
-## 📝 License
+## 📊 Project Statistics
+
+- **Frontend**: Angular 19, TypeScript
+- **Backend**: Spring Boot 3.1, Java 17
+- **Test Coverage**: 36 backend tests (100% pass rate)
+- **API Endpoints**: 8 RESTful endpoints
+- **Components**: 6 Angular components
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
 
 This project is licensed under the MIT License.
 
-## 👥 Contributing
+## 👥 Team
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+- Frontend: Angular 19 with standalone components
+- Backend: Spring Boot 3.1 with comprehensive testing
 
-## 📧 Contact
+## 📧 Support
 
-For any queries or support, please contact: support@blueticket.com
+For support and queries:
+- Create an issue in the repository
+- Email: support@blueticket.com
 
 ## 🙏 Acknowledgments
 
 - Angular Team for the amazing framework
-- Unsplash for placeholder images
-- Design inspiration from modern event platforms
+- Spring Boot Team for the excellent backend framework
+- All open-source contributors
 
 ---
 
-**Built with ❤️ using Angular 19**
+**Built with ❤️ using Angular 19 and Spring Boot 3.1**
+
+## 🔗 Useful Links
+
+- [Angular Documentation](https://angular.io/docs)
+- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
+- [Swagger UI Documentation](https://swagger.io/tools/swagger-ui/)
+- [H2 Database Documentation](https://www.h2database.com/)
