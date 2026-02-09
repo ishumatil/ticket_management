@@ -8,6 +8,29 @@ This is a full-stack application that provides:
 - **Frontend**: Modern Angular 19 UI with responsive design for users and administrators
 - **Backend**: RESTful API built with Spring Boot 3.1 for event and ticket management
 
+## 🌐 Live Backend Deployment
+
+**The Backend API is deployed and publicly accessible:**
+
+| Service | URL |
+|---------|-----|
+| **API Base** | https://ticket-management-system-k1cg.onrender.com/api |
+| **Swagger UI** | https://ticket-management-system-k1cg.onrender.com/swagger-ui/index.html |
+| **API Docs** | https://ticket-management-system-k1cg.onrender.com/v3/api-docs |
+
+**Deployment Details:**
+- **Platform**: Render (Cloud Platform)
+- **Container**: Docker
+- **Status**: 🟢 Live and Running
+- **Database**: H2 (In-Memory)
+
+> **Note**: This is a free tier deployment. The API sleeps after 15 minutes of inactivity. First request after sleep may take 30-60 seconds to respond.
+
+**Quick Test:**
+```bash
+curl https://ticket-management-system-k1cg.onrender.com/api/events
+```
+
 ## 🏗️ Architecture
 
 ```

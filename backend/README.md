@@ -2,6 +2,25 @@
 
 A RESTful API-based ticket management system built with Spring Boot for managing events and ticket reservations.
 
+## 🌐 Live Deployment
+
+**The API is deployed and accessible at:**
+
+| Service | URL |
+|---------|-----|
+| **API Base URL** | https://ticket-management-system-k1cg.onrender.com/api |
+| **Swagger UI** | https://ticket-management-system-k1cg.onrender.com/swagger-ui/index.html |
+| **OpenAPI Docs** | https://ticket-management-system-k1cg.onrender.com/v3/api-docs |
+| **Health Check** | https://ticket-management-system-k1cg.onrender.com/api/events |
+
+**Platform**: Render (Free Tier)
+**Status**: 🟢 Live
+**Docker**: Containerized deployment
+
+> **Note**: Free tier apps sleep after 15 minutes of inactivity. First request after sleep may take 30-60 seconds.
+
+---
+
 ## Table of Contents
 - [Overview](#overview)
 - [Technology Stack](#technology-stack)
