@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ticket-management-api
+    env: java
+    buildCommand: mvn clean package -DskipTests
+    startCommand: java -Dserver.port=$PORT -Dspring.profiles.active=prod -jar target/ticket_management-1.0-SNAPSHOT.jar
+    healthCheckPath: /api/events
+    envVars:
+      - key: JAVA_TOOL_OPTIONS
+        value: -Xmx512m
