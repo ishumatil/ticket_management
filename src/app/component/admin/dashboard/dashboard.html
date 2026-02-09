@@ -1,0 +1,288 @@
+<div class="dashboard-container">
+  <!-- Admin Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2 class="logo">Blue Ticket</h2>
+      <p class="subtitle">Admin Panel</p>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active">
+        <span class="nav-icon">📊</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">🎫</span>
+        <span>Events</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">👥</span>
+        <span>Users</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">💰</span>
+        <span>Bookings</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">📈</span>
+        <span>Analytics</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">⚙️</span>
+        <span>Settings</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="nav-item">
+        <span class="nav-icon">🚪</span>
+        <span>Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Header -->
+    <header class="dashboard-header">
+      <div class="header-left">
+        <h1 class="page-title">Dashboard Overview</h1>
+        <p class="page-subtitle">Welcome back, Admin!</p>
+      </div>
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+          <span class="search-icon">🔍</span>
+        </div>
+        <div class="user-profile">
+          <div class="profile-avatar">A</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Stats Cards -->
+    <section class="stats-section">
+      <div class="stat-card blue">
+        <div class="stat-icon">🎫</div>
+        <div class="stat-content">
+          <div class="stat-label">Total Events</div>
+          <div class="stat-value">245</div>
+          <div class="stat-change positive">+12% from last month</div>
+        </div>
+      </div>
+
+      <div class="stat-card green">
+        <div class="stat-icon">👥</div>
+        <div class="stat-content">
+          <div class="stat-label">Total Users</div>
+          <div class="stat-value">12,847</div>
+          <div class="stat-change positive">+8% from last month</div>
+        </div>
+      </div>
+
+      <div class="stat-card purple">
+        <div class="stat-icon">💰</div>
+        <div class="stat-content">
+          <div class="stat-label">Revenue</div>
+          <div class="stat-value">$485,290</div>
+          <div class="stat-change positive">+15% from last month</div>
+        </div>
+      </div>
+
+      <div class="stat-card orange">
+        <div class="stat-icon">🎟️</div>
+        <div class="stat-content">
+          <div class="stat-label">Tickets Sold</div>
+          <div class="stat-value">8,456</div>
+          <div class="stat-change negative">-3% from last month</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charts Section -->
+    <section class="charts-section">
+      <div class="chart-card">
+        <div class="card-header">
+          <h3>Revenue Overview</h3>
+          <select class="period-select">
+            <option>Last 7 days</option>
+            <option>Last 30 days</option>
+            <option>Last 3 months</option>
+          </select>
+        </div>
+        <div class="chart-placeholder">
+          <div class="chart-bar" style="height: 60%"></div>
+          <div class="chart-bar" style="height: 80%"></div>
+          <div class="chart-bar" style="height: 45%"></div>
+          <div class="chart-bar" style="height: 90%"></div>
+          <div class="chart-bar" style="height: 70%"></div>
+          <div class="chart-bar" style="height: 85%"></div>
+          <div class="chart-bar" style="height: 95%"></div>
+        </div>
+        <div class="chart-labels">
+          <span>Mon</span>
+          <span>Tue</span>
+          <span>Wed</span>
+          <span>Thu</span>
+          <span>Fri</span>
+          <span>Sat</span>
+          <span>Sun</span>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <div class="card-header">
+          <h3>Popular Categories</h3>
+        </div>
+        <div class="category-list">
+          <div class="category-item">
+            <div class="category-info">
+              <span class="category-name">Music & Concerts</span>
+              <span class="category-percentage">45%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 45%"></div>
+            </div>
+          </div>
+          <div class="category-item">
+            <div class="category-info">
+              <span class="category-name">Arts & Culture</span>
+              <span class="category-percentage">30%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 30%"></div>
+            </div>
+          </div>
+          <div class="category-item">
+            <div class="category-info">
+              <span class="category-name">Sports</span>
+              <span class="category-percentage">15%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 15%"></div>
+            </div>
+          </div>
+          <div class="category-item">
+            <div class="category-info">
+              <span class="category-name">Others</span>
+              <span class="category-percentage">10%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" style="width: 10%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Events Table -->
+    <section class="table-section">
+      <div class="table-card">
+        <div class="card-header">
+          <h3>Recent Events</h3>
+          <button class="btn btn-primary">+ Add New Event</button>
+        </div>
+        <div class="table-container">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Event Name</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Tickets Sold</th>
+                <th>Revenue</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="event-cell">
+                    <div class="event-thumb"></div>
+                    <span>Imagine Dragons Concert</span>
+                  </div>
+                </td>
+                <td>Sep 17, 2024</td>
+                <td>Los Angeles, CA</td>
+                <td>1,245</td>
+                <td>$62,250</td>
+                <td><span class="status-badge active">Active</span></td>
+                <td>
+                  <button class="action-btn">✏️</button>
+                  <button class="action-btn">🗑️</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="event-cell">
+                    <div class="event-thumb"></div>
+                    <span>Summer Music Festival</span>
+                  </div>
+                </td>
+                <td>Aug 20, 2024</td>
+                <td>San Francisco, CA</td>
+                <td>856</td>
+                <td>$55,640</td>
+                <td><span class="status-badge active">Active</span></td>
+                <td>
+                  <button class="action-btn">✏️</button>
+                  <button class="action-btn">🗑️</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="event-cell">
+                    <div class="event-thumb"></div>
+                    <span>Art Gallery Opening</span>
+                  </div>
+                </td>
+                <td>Jul 30, 2024</td>
+                <td>New York, NY</td>
+                <td>342</td>
+                <td>$8,550</td>
+                <td><span class="status-badge completed">Completed</span></td>
+                <td>
+                  <button class="action-btn">✏️</button>
+                  <button class="action-btn">🗑️</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="event-cell">
+                    <div class="event-thumb"></div>
+                    <span>Jazz Night Live</span>
+                  </div>
+                </td>
+                <td>Oct 5, 2024</td>
+                <td>Chicago, IL</td>
+                <td>425</td>
+                <td>$17,000</td>
+                <td><span class="status-badge upcoming">Upcoming</span></td>
+                <td>
+                  <button class="action-btn">✏️</button>
+                  <button class="action-btn">🗑️</button>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="event-cell">
+                    <div class="event-thumb"></div>
+                    <span>EDM Festival 2024</span>
+                  </div>
+                </td>
+                <td>Sep 24, 2024</td>
+                <td>Miami, FL</td>
+                <td>2,150</td>
+                <td>$182,750</td>
+                <td><span class="status-badge active">Active</span></td>
+                <td>
+                  <button class="action-btn">✏️</button>
+                  <button class="action-btn">🗑️</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

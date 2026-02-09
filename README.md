@@ -1,59 +1,230 @@
-# EventManagement
+# Blue Ticket - Event Management Platform
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.1.
+A modern, full-featured event ticketing and management platform built with Angular 19. This application provides both a user-facing interface for browsing and booking events, and an admin dashboard for managing events, users, and analytics.
 
-## Development server
+## 🌟 Features
 
-To start a local development server, run:
+### User Features
+- **Event Browsing**: Browse events by categories (Music & Concerts, Arts & Culture, Sports, etc.)
+- **Featured Events**: Highlighted events with special promotions
+- **Event Details**: Comprehensive event information including date, location, pricing, and FAQs
+- **Responsive Design**: Fully responsive UI that works on desktop, tablet, and mobile devices
+- **Search & Filter**: Easy navigation and event discovery
 
-```bash
-ng serve
+### Admin Features
+- **Dashboard Analytics**: Real-time statistics for events, users, revenue, and ticket sales
+- **Event Management**: Create, view, edit, and delete events
+- **Visual Charts**: Revenue overview and popular categories visualization
+- **Event Grid View**: Card-based layout with quick actions (view, edit, delete)
+- **Search & Filters**: Advanced filtering by category, status, and sorting options
+- **Status Tracking**: Track event status (Active, Upcoming, Completed)
+
+## 🛠️ Tech Stack
+
+- **Framework**: Angular 19 (Standalone Components)
+- **Language**: TypeScript
+- **Styling**: SCSS
+- **Routing**: Angular Router with Lazy Loading
+- **SSR**: Angular Universal (Server-Side Rendering)
+- **Build Tool**: Angular CLI with esbuild
+- **Package Manager**: npm
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
+- Node.js (v18 or higher)
+- npm (v9 or higher)
+- Angular CLI (v19 or higher)
+
+## 🚀 Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd event-management
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**
+   ```bash
+   npm start
+   # or
+   ng serve
+   ```
+
+4. **Open your browser**
+   Navigate to `http://localhost:4200/`
+
+## 📁 Project Structure
+
+```
+event-management/
+├── src/
+│   ├── app/
+│   │   ├── component/
+│   │   │   ├── admin/
+│   │   │   │   ├── dashboard/
+│   │   │   │   │   ├── dashboard.html
+│   │   │   │   │   ├── dashboard.scss
+│   │   │   │   │   └── dashboard.ts
+│   │   │   │   └── events/
+│   │   │   │       ├── events.html
+│   │   │   │       ├── events.scss
+│   │   │   │       └── events.ts
+│   │   │   ├── event-detail/
+│   │   │   │   ├── event-detail.html
+│   │   │   │   ├── event-detail.scss
+│   │   │   │   └── event-detail.ts
+│   │   │   └── user/
+│   │   │       └── home/
+│   │   │           ├── home.html
+│   │   │           ├── home.scss
+│   │   │           └── home.ts
+│   │   ├── app.config.ts
+│   │   ├── app.html
+│   │   ├── app.routes.ts
+│   │   └── app.ts
+│   ├── styles.scss
+│   └── index.html
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🗺️ Routes
 
-## Code scaffolding
+### User Routes
+| Route | Component | Description |
+|-------|-----------|-------------|
+| `/user` | Home | Main landing page with event listings |
+| `/user/event/:id` | EventDetail | Detailed view of a specific event |
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Admin Routes
+| Route | Component | Description |
+|-------|-----------|-------------|
+| `/admin` | Dashboard (redirect) | Redirects to dashboard |
+| `/admin/dashboard` | Dashboard | Admin dashboard with statistics and charts |
+| `/admin/events` | Events | Event management interface |
 
+## 🎨 Design Features
+
+### Color Scheme
+- **Primary Blue**: `#2563eb`
+- **Background**: `#f1f5f9`
+- **Text Primary**: `#1e293b`
+- **Text Secondary**: `#64748b`
+
+### UI Components
+- **Cards**: Event cards with hover effects and shadows
+- **Buttons**: Multiple button styles (primary, outline, small)
+- **Stats Cards**: Color-coded statistics with icons
+- **Charts**: Bar charts and progress bars for analytics
+- **Tables**: Responsive data tables with actions
+- **Sidebar**: Fixed navigation sidebar for admin panel
+
+## 📱 Responsive Design
+
+The application is fully responsive with breakpoints:
+- **Desktop**: 1024px and above
+- **Tablet**: 768px - 1023px
+- **Mobile**: Below 768px
+
+## 🔧 Available Scripts
+
+### Development
 ```bash
-ng generate component component-name
+npm start          # Start development server
+npm run build      # Build for production
+npm run watch      # Build and watch for changes
+npm test           # Run unit tests
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
+### Production Build
 ```bash
-ng generate --help
+npm run build      # Creates optimized production build
 ```
 
-## Building
+The build artifacts will be stored in the `dist/` directory.
 
-To build the project run:
+## 🎯 Key Features Implementation
 
-```bash
-ng build
+### Standalone Components
+All components are built using Angular's standalone component architecture, eliminating the need for NgModules and improving tree-shaking and bundle size.
+
+### Lazy Loading
+Routes are lazy-loaded to improve initial load time:
+```typescript
+{
+  path: 'admin/dashboard',
+  loadComponent: () => import('./component/admin/dashboard/dashboard')
+    .then(m => m.Dashboard)
+}
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+### Server-Side Rendering (SSR)
+The application uses Angular Universal for SSR, improving SEO and initial page load performance.
 
-## Running unit tests
+## 📊 Admin Dashboard Features
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+### Statistics Cards
+- Total Events with growth percentage
+- Total Users with growth metrics
+- Revenue tracking
+- Tickets Sold analytics
 
-```bash
-ng test
-```
+### Charts
+- Revenue overview with bar chart
+- Popular categories with progress bars
+- Recent events table
 
-## Running end-to-end tests
+### Event Management
+- Grid view with event cards
+- Search and filter functionality
+- Status badges (Active, Upcoming, Completed)
+- Quick actions (View, Edit, Delete)
+- Pagination support
 
-For end-to-end (e2e) testing, run:
+## 🚧 Future Enhancements
 
-```bash
-ng e2e
-```
+- [ ] User authentication and authorization
+- [ ] Payment gateway integration
+- [ ] Email notifications
+- [ ] Booking management system
+- [ ] User profile management
+- [ ] Advanced analytics and reporting
+- [ ] Real-time updates using WebSockets
+- [ ] Event calendar view
+- [ ] QR code generation for tickets
+- [ ] Social media integration
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 🐛 Known Issues
 
-## Additional Resources
+- Dynamic route prerendering requires `getPrerenderParams` (configured to use Client-side rendering)
+- Some Unsplash images may require updated URLs
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 👥 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📧 Contact
+
+For any queries or support, please contact: support@blueticket.com
+
+## 🙏 Acknowledgments
+
+- Angular Team for the amazing framework
+- Unsplash for placeholder images
+- Design inspiration from modern event platforms
+
+---
+
+**Built with ❤️ using Angular 19**

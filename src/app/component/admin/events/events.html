@@ -1,0 +1,360 @@
+<div class="events-container">
+  <!-- Admin Sidebar (same as dashboard) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2 class="logo">Blue Ticket</h2>
+      <p class="subtitle">Admin Panel</p>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item">
+        <span class="nav-icon">📊</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="nav-item active">
+        <span class="nav-icon">🎫</span>
+        <span>Events</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">👥</span>
+        <span>Users</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">💰</span>
+        <span>Bookings</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">📈</span>
+        <span>Analytics</span>
+      </a>
+      <a href="#" class="nav-item">
+        <span class="nav-icon">⚙️</span>
+        <span>Settings</span>
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <a href="#" class="nav-item">
+        <span class="nav-icon">🚪</span>
+        <span>Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Header -->
+    <header class="events-header">
+      <div class="header-left">
+        <h1 class="page-title">Event Management</h1>
+        <p class="page-subtitle">Manage and organize your events</p>
+      </div>
+      <div class="header-right">
+        <button class="btn btn-primary">+ Create New Event</button>
+      </div>
+    </header>
+
+    <!-- Filters and Search -->
+    <section class="filters-section">
+      <div class="search-filter">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" placeholder="Search events...">
+        </div>
+        <select class="filter-select">
+          <option>All Categories</option>
+          <option>Music & Concerts</option>
+          <option>Arts & Culture</option>
+          <option>Sports</option>
+          <option>Theater</option>
+        </select>
+        <select class="filter-select">
+          <option>All Status</option>
+          <option>Active</option>
+          <option>Upcoming</option>
+          <option>Completed</option>
+          <option>Cancelled</option>
+        </select>
+        <select class="filter-select">
+          <option>Sort By: Latest</option>
+          <option>Sort By: Name</option>
+          <option>Sort By: Date</option>
+          <option>Sort By: Price</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="events-grid-section">
+      <div class="events-grid">
+        <!-- Event Card 1 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge active">Active</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Imagine Dragons Concert</h3>
+              <span class="event-price">$50.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Sep 17, 2024 • 8:00 PM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>Los Angeles, CA</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>1,245 / 2,000 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$62,250</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">8,432</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card 2 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge active">Active</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Summer Music Festival</h3>
+              <span class="event-price">$65.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Aug 20, 2024 • 7:00 PM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>San Francisco, CA</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>856 / 1,500 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$55,640</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">5,234</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card 3 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge upcoming">Upcoming</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Rock Night Live</h3>
+              <span class="event-price">$55.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Oct 28, 2024 • 9:00 PM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>Chicago, IL</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>425 / 1,200 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$23,375</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">3,120</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card 4 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge completed">Completed</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Jazz Evening</h3>
+              <span class="event-price">$40.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Jul 5, 2024 • 8:00 PM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>Boston, MA</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>342 / 500 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$13,680</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">2,456</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card 5 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge active">Active</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Electronic Dreams</h3>
+              <span class="event-price">$70.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Sep 10, 2024 • 10:00 PM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>Miami, FL</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>1,820 / 3,000 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$127,400</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">12,345</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Card 6 -->
+        <div class="admin-event-card">
+          <div class="event-image">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400" alt="Event">
+            <div class="event-overlay">
+              <button class="overlay-btn">👁️ View</button>
+              <button class="overlay-btn">✏️ Edit</button>
+              <button class="overlay-btn delete">🗑️ Delete</button>
+            </div>
+            <span class="status-badge active">Active</span>
+          </div>
+          <div class="event-content">
+            <div class="event-header">
+              <h3 class="event-title">Modern Art Exhibition</h3>
+              <span class="event-price">$25.00</span>
+            </div>
+            <div class="event-meta">
+              <div class="meta-item">
+                <span class="icon">📅</span>
+                <span>Daily • 10:00 AM</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">📍</span>
+                <span>New York, NY</span>
+              </div>
+              <div class="meta-item">
+                <span class="icon">🎟️</span>
+                <span>678 / 1,000 sold</span>
+              </div>
+            </div>
+            <div class="event-stats">
+              <div class="stat">
+                <span class="stat-label">Revenue</span>
+                <span class="stat-value">$16,950</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Views</span>
+                <span class="stat-value">4,567</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pagination -->
+    <section class="pagination-section">
+      <div class="pagination">
+        <button class="page-btn" disabled>&larr; Previous</button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <button class="page-btn">4</button>
+        <button class="page-btn">Next &rarr;</button>
+      </div>
+    </section>
+  </main>
+</div>
