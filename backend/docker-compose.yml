@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  # Spring Boot Backend API
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ticket-management-api
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=prod
+      - PORT=8080
+      - JAVA_OPTS=-Xmx512m -Xms256m
+    volumes:
+      # Persist H2 database data
+      - h2-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/events"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - ticket-network
+
+  # Optional: PostgreSQL Database (uncomment to use instead of H2)
+  # postgres:
+  #   image: postgres:15-alpine
+  #   container_name: ticket-management-db
+  #   environment:
+  #     POSTGRES_DB: ticketdb
+  #     POSTGRES_USER: ticketuser
+  #     POSTGRES_PASSWORD: ticketpass
+  #   ports:
+  #     - "5432:5432"
+  #   volumes:
+  #     - postgres-data:/var/lib/postgresql/data
+  #   networks:
+  #     - ticket-network
+  #   healthcheck:
+  #     test: ["CMD-SHELL", "pg_isready -U ticketuser -d ticketdb"]
+  #     interval: 10s
+  #     timeout: 5s
+  #     retries: 5
+
+volumes:
+  h2-data:
+    driver: local
+  # postgres-data:
+  #   driver: local
+
+networks:
+  ticket-network:
+    driver: bridge

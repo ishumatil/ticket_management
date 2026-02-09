@@ -1,0 +1,52 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+DEPLOYMENT.md
+README.md
+PROMPT_BUILD.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Database
+data/
+*.db
+
+# Test files
+*.test
+test/
+
+# Application
+application-local.properties

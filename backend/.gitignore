@@ -35,3 +35,8 @@ data/
 
 # Application
 application-local.properties
+
+# Docker
+.docker/
+docker-volumes/
+*.tar
